@@ -1,0 +1,21 @@
+# Environment variables
+.env
+*.env
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Xcode
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# Node modules
+node_modules/
+
+# Build outputs
+build/
+dist/
